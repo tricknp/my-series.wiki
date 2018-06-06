@@ -1,2 +1,2 @@
 # Documentação
-#### A [documentação](https://reactjs.org/docs/hello-world.html)do react é bem completa e detalhada. Infelizmente não tem a documentação oficial traduzida para português. Porém, existe um [repositório](https://github.com/rafaeldiassoares/react-docs-ptbr) no github que a própria comunidade está traduzindo. 
+#### A [documentação](https://reactjs.org/docs/hello-world.html)do react é bem completa e detalhada. Infelizmente não tem a documentação oficial traduzida para português. 
