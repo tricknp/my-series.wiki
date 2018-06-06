@@ -15,3 +15,5 @@ Para a instalação basta digitar o seguinte comando no terminal.
 Para criar um projeto basta digitar o seguinte comando no terminal.
 
 `create-react-app nome_do_seu_app`
+
+## [Tutorial de instalação no youtube](https://youtu.be/dkI2y5chHNw)
